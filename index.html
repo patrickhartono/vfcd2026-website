@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VFCD 2026 — Vietnam Festival of Creativity & Design</title>
+<meta name="description" content="Vietnam Festival of Creativity & Design 2026 — Living Festival. 21–27 September 2026, Ho Chi Minh City. Expressions of Interest now open.">
+<style>
+  :root {
+    --ink: #111;
+    --paper: #fafaf7;
+    --muted: #666;
+    --accent: #c8412c;
+    --rule: #e5e5e0;
+    --max: 1100px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  header {
+    border-bottom: 1px solid var(--rule);
+    padding: 28px 0;
+  }
+  header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  header img {
+    height: 48px;
+    width: auto;
+  }
+  nav a {
+    color: var(--ink);
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+  }
+  nav a:hover { color: var(--accent); }
+
+  .hero {
+    padding: 96px 0 72px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero .eyebrow {
+    font-size: 14px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin-bottom: 28px;
+    max-width: 900px;
+  }
+  .hero .meta {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    color: var(--muted);
+    font-size: 17px;
+    margin-top: 24px;
+  }
+  .hero .meta span { color: var(--ink); font-weight: 600; }
+
+  section {
+    padding: 80px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  h2 {
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 28px;
+    line-height: 1.15;
+  }
+  h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  p { margin-bottom: 18px; max-width: 760px; }
+  p + p { margin-top: 0; }
+
+  .tracks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 48px;
+    margin-top: 32px;
+  }
+  .track {
+    border-top: 2px solid var(--ink);
+    padding-top: 18px;
+  }
+  .track .num {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .track p { color: var(--muted); font-size: 15.5px; }
+
+  .cta {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 80px 0;
+    border-bottom: none;
+  }
+  .cta h2 { color: var(--paper); }
+  .cta p { color: #ccc; }
+  .cta a.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 32px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .cta a.button:hover { background: #b13923; }
+
+  .deadlines {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .deadline {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid var(--rule);
+  }
+  .deadline .label {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .deadline .date {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  ul.requirements {
+    list-style: none;
+    margin: 16px 0 24px 0;
+  }
+  ul.requirements li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--muted);
+  }
+  ul.requirements li:last-child { border-bottom: none; }
+  ul.requirements li strong { color: var(--ink); font-weight: 600; }
+
+  .ntro-format {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 28px;
+    margin-top: 24px;
+  }
+  .ntro-format h4 {
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .ntro-format p { font-size: 15.5px; color: var(--muted); margin-bottom: 12px; }
+
+  footer {
+    padding: 60px 0 40px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer p { max-width: none; }
+  footer .ack {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  footer .contact {
+    margin-bottom: 28px;
+  }
+  footer a {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+
+  @media (max-width: 720px) {
+    nav { display: none; }
+    .tracks { grid-template-columns: 1fr; }
+    .hero { padding: 56px 0 48px; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <img src="assets/vfcd-logo.png" alt="Vietnam Festival of Creativity & Design">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#submit">Submit</a>
+      <a href="#dates">Dates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">Vietnam Festival of Creativity &amp; Design 2026</div>
+    <h1>Living Festival: Creativity as a Living, Evolving System.</h1>
+    <div class="meta">
+      <div>Festival Dates: <span>21–27 September 2026</span></div>
+      <div>Location: <span>Ho Chi Minh City, Vietnam</span></div>
+      <div>EOI Deadline: <span>30 June 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>About VFCD 2026</h2>
+    <p>The VFCD Living Festival positions creativity as an active and evolving system. It emerges through exhibition, dialogue, participation and field-based inquiry, and is sustained through continuous exchange between people, practices and place.</p>
+    <p>Across four interconnected tracks, the festival unfolds as a dynamic ecology rather than a fixed event. It brings together archival sensibilities, critical conversations, public engagement and territorial exploration to connect local practices with regional and global contexts.</p>
+    <p>Through encounters, collaborations and shared experiences, the festival becomes a living condition shaped by those who participate in it.</p>
+  </div>
+</section>
+
+<section id="tracks">
+  <div class="container">
+    <h2>Four Tracks</h2>
+    <p>VFCD 2026 unfolds across four interconnected programmes, each engaging creativity through different forms of inquiry, encounter and exchange.</p>
+    <div class="tracks">
+      <div class="track">
+        <div class="num">Track 01</div>
+        <h3>Living Festival (Exhibition)</h3>
+        <p>An exhibition exploring the idea of the Living Festival as a form of creativity that lives, breathes, communicates and engages with others. Positioned not as a fixed narrative but as an evolving, responsive entity.</p>
+      </div>
+      <div class="track">
+        <div class="num">Track 02</div>
+        <h3>Reflection Roundtables (FFF)</h3>
+        <p>Festival Futures Forward — a series of regional and global dialogues bringing together festival directors from Southeast Asia and Europe to reflect on evolving festival models, shared challenges and future directions.</p>
+      </div>
+      <div class="track">
+        <div class="num">Track 03</div>
+        <h3>Living Laboratories</h3>
+        <p>A participatory platform exploring living industries through direct engagement with the spaces, projects and creative practices shaping Ho Chi Minh City. Operating across a central festival hub and a network of satellite events.</p>
+      </div>
+      <div class="track">
+        <div class="num">Track 04</div>
+        <h3>CDW 2026: Metabolic Delta Flow</h3>
+        <p>A field-based subconference investigating the Mekong Delta as a living archive of ecological, cultural and economic flows. An immersive, site-responsive ticketed programme.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="submit">
+  <div class="container">
+    <h2>Call for Expressions of Interest</h2>
+    <p>We invite expressions of interest from artists, designers, researchers, collectives and practitioners for Track 1 (Living Festival Exhibition) and Track 3 (Living Laboratories).</p>
+    <p>Selected works should engage with creativity as a living, dynamic system: participation, interaction, exchange, and the relationships between people, practices and place.</p>
+    <a class="button" href="mailto:vfcd.events@gmail.com?subject=VFCD%202026%20EOI%20Submission">Submit Your EOI</a>
+  </div>
+</section>
+
+<section id="requirements">
+  <div class="container">
+    <h2>Submission Requirements</h2>
+    <p>All submissions must include the following materials. Proposals are reviewed through a double peer-review process by the VN Creative Work Review Panel.</p>
+
+    <h3 style="margin-top: 32px;">Track 1 — Living Festival (Exhibition)</h3>
+    <ul class="requirements">
+      <li><strong>Project description</strong> — max 500 words, structured using the NTRO research statement format (see below)</li>
+      <li><strong>Visual documentation</strong> — images, video links or portfolio</li>
+      <li><strong>Dimensions and technical requirements</strong> — installation needs and spatial considerations</li>
+      <li><strong>Artist or collective biography</strong> — max 150 words</li>
+      <li><strong>Links to previous work</strong> — if applicable</li>
+    </ul>
+
+    <h3 style="margin-top: 32px;">Track 3 — Living Laboratories</h3>
+    <ul class="requirements">
+      <li><strong>Proposal description</strong> — max 300 words</li>
+      <li><strong>Format of participation</strong> — workshop, performance, screening, studio visit, etc.</li>
+      <li><strong>Visual or media documentation</strong> — portfolio, images, video links</li>
+      <li><strong>Technical and spatial requirements</strong></li>
+      <li><strong>Short biography or organisation profile</strong> — max 150 words</li>
+      <li><strong>Availability during festival dates</strong></li>
+    </ul>
+
+    <div class="ntro-format">
+      <h4>NTRO Research Statement Format</h4>
+      <p>Project descriptions for Track 1 must follow RMIT's Non-Traditional Research Output (NTRO) format. The statement is a maximum of 250 words and uses three subheadings:</p>
+      <p><strong>Research Background</strong> — context, problem, theoretical framing.<br>
+      <strong>Research Contribution</strong> — describe the work and the new knowledge it generates.<br>
+      <strong>Research Significance</strong> — why it matters, evidence of excellence, peer recognition.</p>
+    </div>
+  </div>
+</section>
+
+<section id="criteria">
+  <div class="container">
+    <h2>Selection Criteria</h2>
+    <p>Submissions will be assessed based on the following criteria:</p>
+    <ul class="requirements">
+      <li><strong>Alignment with the Living Festival concept</strong> — does the work engage with creativity as a living, evolving system?</li>
+      <li><strong>Strength of idea and artistic approach</strong></li>
+      <li><strong>Potential for audience engagement and interaction</strong></li>
+      <li><strong>Feasibility within the exhibition or programme context</strong></li>
+      <li><strong>Relevance to local context and cultural exchange</strong></li>
+    </ul>
+  </div>
+</section>
+
+<section id="dates">
+  <div class="container">
+    <h2>Important Dates</h2>
+    <div class="deadlines">
+      <div class="deadline">
+        <div class="label">EOI Submission Deadline</div>
+        <div class="date">30 June 2026</div>
+      </div>
+      <div class="deadline">
+        <div class="label">Notification of Results</div>
+        <div class="date">30 May 2026</div>
+      </div>
+      <div class="deadline">
+        <div class="label">Festival Dates</div>
+        <div class="date">21–27 Sept 2026</div>
+      </div>
+    </div>
+    <p style="margin-top: 28px; color: var(--muted); font-size: 15px;">Note: No funding is available for work creation, transportation, or events. Selected participants are responsible for their own production costs.</p>
+  </div>
+</section>
+
+<section id="committee">
+  <div class="container">
+    <h2>Organising Committee</h2>
+    <p>VFCD 2026 is presented by RMIT University Vietnam in partnership with the Vietnam National Institute of Culture and Arts Studies (VICAS).</p>
+    <p>The Creative Works Review Panel comprises practitioners and researchers across architecture, interiors, urban planning, product design, fashion, animation, game design, film studies, digital media, professional communication, fine art and curatorial practice.</p>
+    <p>Full committee details will be announced shortly.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <h2 style="color: var(--ink); margin-bottom: 24px;">Contact</h2>
+    <div class="contact">
+      <p>For submission and conference enquiries: <a href="mailto:patrick.hartono@rmit.edu.vn">patrick.hartono@rmit.edu.vn</a></p>
+      <p>To submit your EOI: <a href="mailto:vfcd.events@gmail.com">vfcd.events@gmail.com</a></p>
+      <p>RMIT University Vietnam, 702 Nguyen Van Linh Boulevard, Tan Phong Ward, District 7, Ho Chi Minh City, Vietnam</p>
+    </div>
+
+    <div class="ack">
+      <p>The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
+      <p style="margin-top: 24px;">&copy; 2026 Vietnam Festival of Creativity &amp; Design. Presented by RMIT University Vietnam.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
